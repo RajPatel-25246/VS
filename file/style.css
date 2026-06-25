@@ -1,0 +1,23 @@
+body{
+font-family:Arial;
+background:#121212;
+color:white;
+padding:40px;
+}
+
+h1{
+color:#00ff99;
+}
+
+p{
+font-size:18px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+cursor:pointer;
+background:#0078d7;
+color:white;
+border-radius:5px;
+}
